@@ -1,0 +1,17 @@
+# Python gereksiz dosyaları
+__pycache__/
+*.pyc
+
+# VS Code ayar dosyaları
+.vscode/
+
+# BÜYÜK DOSYALAR (Bunları yükleme!)
+datasets/
+runs/
+raw_data/
+*.pt
+*.zip
+
+# Sanal ortam (Varsa)
+venv/
+env/
